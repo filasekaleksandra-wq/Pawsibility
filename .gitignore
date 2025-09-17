@@ -1,0 +1,4 @@
+.venv/*
+psiukajka/psiukajka/__pycache__/*
+psiukajka/api/__pycache__/*
+psiukajka/api/migrations/__pycache__/*
